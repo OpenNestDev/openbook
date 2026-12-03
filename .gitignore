@@ -1,0 +1,26 @@
+# Gradle / build
+.gradle/
+build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Local config & secrets (never commit)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Device test output (§17.3)
+shots/
+*.mp4
+
+# Local planning docs (not committed)
+OpenBook-App-Prompt.md
+PHASES.md
